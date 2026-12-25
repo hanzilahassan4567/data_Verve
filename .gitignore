@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.DS_Store
+saved_models/*.keras
+saved_models/*.h5
+saved_models_bundle.zip
+saveit/
+nowornever/
+okproject/
+okproject21/
